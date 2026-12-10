@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Player</title>
+  <style>
+    :root {
+      --bg-main: #111113;
+      --bg-sidebar: #1c1c1e;
+      --bg-player: #242426;
+      --bg-hover: #2c2c2e;
+      --accent: #0a84ff;
+      --text-primary: #ffffff;
+      --text-secondary: #8e8e93;
+      --border: #2c2c2e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg-main); color: var(--text-primary); height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+    
+    .app-body { display: flex; flex: 1; overflow: hidden; }
+    .sidebar { width: 220px; background: var(--bg-sidebar); border-right: 1px solid var(--border); padding: 16px 12px; display: flex; flex-direction: column; gap: 4px; }
+    .nav-section { font-size: 11px; font-weight: 700; color: var(--text-secondary); letter-spacing: 0.06em; padding: 12px 12px 6px; text-transform: uppercase; }
+    .nav-item { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 8px; color: var(--text-secondary); font-size: 14px; font-weight: 500; cursor: pointer; transition: 0.15s; }
+    .nav-item:hover { background: var(--bg-hover); color: var(--text-primary); }
+    .nav-item.active { background: var(--accent); color: #fff; }
+    
+    .main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+    .topbar { padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.04); }
+    .search-box { background: #242426; border: 1px solid #323236; border-radius: 8px; padding: 7px 12px; color: #fff; width: 260px; font-size: 13px; outline: none; }
+    .search-box:focus { border-color: var(--accent); }
+    .content { flex: 1; overflow-y: auto; padding: 20px 28px 40px; }
+    .view-header { display: flex; align-items: baseline; gap: 10px; margin-bottom: 20px; }
+    .view-header h1 { font-size: 28px; font-weight: 700; }
+    .view-header span { color: var(--text-secondary); font-size: 14px; }
+
+    .song-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .song-table th { text-align: left; color: var(--text-secondary); font-size: 11px; font-weight: 600; letter-spacing: 0.05em; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+    .song-row { border-radius: 8px; cursor: pointer; transition: background 0.12s; }
+    .song-row:hover { background: var(--bg-hover); }
+    .song-row.playing td:nth-child(2) { color: var(--accent); font-weight: 600; }
+    .song-row td { padding: 8px 10px; vertical-align: middle; }
+    .song-title-cell { display: flex; align-items: center; gap: 12px; }
+    .mini-art { width: 36px; height: 36px; border-radius: 6px; object-fit: cover; background: #2c2c2e; flex-shrink: 0; }
+    .heart-btn { background: none; border: none; color: var(--text-secondary); cursor: pointer; font-size: 15px; }
+    .heart-btn.loved { color: #ff375f; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 24px; }
+    .card { cursor: pointer; }
+    .card-art { width: 100%; aspect-ratio: 1; border-radius: 10px; object-fit: cover; background: #2c2c2e; margin-bottom: 10px; box-shadow: 0 6px 18px rgba(0,0,0,0.35); transition: transform 0.15s; }
+    .card:hover .card-art { transform: scale(1.02); }
+    .card-art.round { border-radius: 50%; }
+    .card-title { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .card-sub { font-size: 12px; color: var(--text-secondary); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .artist-card { text-align: center; }
+
+    .player-bar { height: 76px; background: var(--bg-player); border-top: 1px solid #323236; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; gap: 20px; z-index: 20; }
+    .now-info { display: flex; align-items: center; gap: 12px; width: 280px; cursor: pointer; min-width: 0; }
+    .now-art { width: 48px; height: 48px; border-radius: 6px; object-fit: cover; background: #333; flex-shrink: 0; }
+    .now-text { min-width: 0; }
+    .now-title { font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .now-artist { font-size: 12px; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    
+    .controls { display: flex; align-items: center; gap: 18px; }
+    .ctrl-btn { background: none; border: none; color: #d1d1d6; cursor: pointer; font-size: 16px; display: flex; align-items: center; justify-content: center; }
+    .ctrl-btn:hover, .ctrl-btn.active { color: var(--accent); }
+    .play-circle { width: 38px; height: 38px; border-radius: 50%; background: #fff; color: #000; border: none; font-size: 15px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+    
+    .wave-wrap { display: flex; align-items: center; gap: 10px; width: 320px; }
+    .time-label { font-size: 11px; color: var(--text-secondary); font-variant-numeric: tabular-nums; width: 36px; }
+    .waveform { flex: 1; height: 28px; display: flex; align-items: center; gap: 2px; cursor: pointer; }
+    .wave-bar { flex: 1; background: #48484a; border-radius: 2px; transition: background 0.1s; }
+    .wave-bar.played { background: var(--accent); }
+
+    .modal { position: fixed; inset: 0 0 76px 0; background: #0c0c0e; display: none; align-items: center; justify-content: center; z-index: 15; }
+    .modal.open { display: flex; }
+    .modal-close { position: absolute; top: 24px; right: 28px; width: 36px; height: 36px; border-radius: 50%; background: #2c2c2e; border: none; color: #fff; font-size: 16px; cursor: pointer; }
+    .modal-art { width: min(65vh, 75vw); aspect-ratio: 1; border-radius: 12px; object-fit: cover; box-shadow: 0 24px 60px rgba(0,0,0,0.75); }
+
+    @media (max-width: 768px) {
+      .app-body { flex-direction: column-reverse; }
+      .sidebar { width: 100%; flex-direction: row; justify-content: space-around; padding: 6px; border-right: none; border-top: 1px solid var(--border); }
+      .nav-section, .wave-wrap { display: none; }
+      .now-info { width: auto; flex: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-body">
+    <aside class="sidebar">
+      <div class="nav-section">Library</div>
+      <div class="nav-item active" data-view="songs">🎵 Songs</div>
+      <div class="nav-item" data-view="albums">💿 Albums</div>
+      <div class="nav-item" data-view="artists">👤 Artists</div>
+      <div class="nav-item" data-view="genres">🎸 Genres</div>
+      <div class="nav-item" data-view="loved">🤍 Loved Songs</div>
+    </aside>
+
+    <main class="main">
+      <div class="topbar">
+        <input type="text" class="search-box" id="searchInput" placeholder="Search songs, artists, albums..." />
+      </div>
+      <div class="content" id="contentArea"></div>
+    </main>
+  </div>
+
+  <div class="modal" id="nowModal">
+    <button class="modal-close" id="closeModal">✕</button>
+    <img class="modal-art" id="modalArt" src="" alt="Album Art" />
+  </div>
+
+  <footer class="player-bar">
+    <div class="now-info" id="openModal">
+      <img class="now-art" id="barArt" src="" alt="" />
+      <div class="now-text">
+        <div class="now-title" id="barTitle">Nothing playing</div>
+        <div class="now-artist" id="barArtist">Pick a song</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="ctrl-btn" id="shuffleBtn" title="Shuffle">🔀</button>
+      <button class="ctrl-btn" id="prevBtn" title="Previous">⏮</button>
+      <button class="play-circle" id="playBtn" title="Play/Pause">▶</button>
+      <button class="ctrl-btn" id="nextBtn" title="Next">⏭</button>
+      <button class="ctrl-btn" id="repeatBtn" title="Repeat">🔁</button>
+    </div>
+
+    <div class="wave-wrap">
+      <span class="time-label" id="curTime" style="text-align:right">0:00</span>
+      <div class="waveform" id="waveform"></div>
+      <span class="time-label" id="remTime">-0:00</span>
+    </div>
+  </footer>
+
+  <audio id="audio"></audio>
+
+  <script>
+    let allSongs = [];
+    let queue = [];
+    let currentIndex = -1;
+    let currentView = "songs";
+    let filterQuery = "";
+    let isShuffle = false;
+    let isRepeat = false;
+    let loved = new Set(JSON.parse(localStorage.getItem("lovedSongs") || "[]"));
+
+    const audio = document.getElementById("audio");
+    const contentArea = document.getElementById("contentArea");
+    const waveformEl = document.getElementById("waveform");
+    const fallbackArt = "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><rect width='200' height='200' fill='%232c2c2e'/><text x='50%' y='54%' font-size='64' text-anchor='middle' fill='%238e8e93'>🎵</text></svg>";
+
+    document.getElementById("barArt").src = fallbackArt;
+
+    for (let i = 0; i < 48; i++) {
+      const bar = document.createElement("div");
+      bar.className = "wave-bar";
+      bar.style.height = (25 + Math.abs(Math.sin(i * 0.45)) * 75) + "%";
+      waveformEl.appendChild(bar);
+    }
+
+    async function init() {
+      try {
+        const res = await fetch("songs.json");
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        allSongs = await res.json();
+        queue = [...allSongs];
+        render();
+      } catch (err) {
+        contentArea.innerHTML = `<p style="color:#ff453a;padding:20px;">Could not load songs.json (${err.message}). Make sure songs.json is in the same folder and you are running via a web server or GitHub Pages.</p>`;
+      }
+    }
+
+    function fmt(sec) {
+      if (typeof sec === "string" && sec.includes(":")) return sec;
+      const num = Number(sec);
+      if (!num || isNaN(num)) return "0:00";
+      const m = Math.floor(num / 60);
+      const s = Math.floor(num % 60);
+      return `${m}:${s < 10 ? "0" : ""}${s}`;
+    }
+
+    function esc(str) {
+      return String(str ?? "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+    }
+
+    function toggleLove(file, e) {
+      e.stopPropagation();
+      loved.has(file) ? loved.delete(file) : loved.add(file);
+      localStorage.setItem("lovedSongs", JSON.stringify([...loved]));
+      render();
+    }
+
+    function playSong(song, list = allSongs) {
+      queue = list;
+      currentIndex = queue.findIndex(s => s.file === song.file);
+      audio.src = encodeURI(song.file);
+      audio.play();
+      updateBar(song);
+      render();
+    }
+
+    function updateBar(song) {
+      const art = song.cover ? encodeURI(song.cover) : fallbackArt;
+      document.getElementById("barArt").src = art;
+      document.getElementById("modalArt").src = art;
+      document.getElementById("barTitle").textContent = song.title;
+      document.getElementById("barArtist").textContent = song.artist;
+      document.getElementById("playBtn").textContent = "⏸";
+
+      const bars = waveformEl.children;
+      for (let i = 0; i < bars.length; i++) {
+        const seed = (song.title.charCodeAt(i % song.title.length) + i * 17) % 100;
+        bars[i].style.height = Math.max(18, seed) + "%";
+      }
+
+      if ("mediaSession" in navigator) {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: song.title,
+          artist: song.artist,
+          album: song.album,
+          artwork: [{ src: art }]
+        });
+      }
+    }
+
+    function renderSongsTable(list, heading = "Songs") {
+      const rows = list.map((s, idx) => {
+        const isPlaying = currentIndex >= 0 && queue[currentIndex]?.file === s.file;
+        const art = s.cover ? encodeURI(s.cover) : fallbackArt;
+        const isLoved = loved.has(s.file);
+        return `
+          <tr class="song-row ${isPlaying ? "playing" : ""}" data-idx="${idx}">
+            <td>${idx + 1}</td>
+            <td>
+              <div class="song-title-cell">
+                <img class="mini-art" src="${art}" alt="" loading="lazy" />
+                <span>${esc(s.title)}</span>
+              </div>
+            </td>
+            <td>${esc(s.artist)}</td>
+            <td>${esc(s.album)}</td>
+            <td>${esc(fmt(s.duration))}</td>
+            <td><button class="heart-btn ${isLoved ? "loved" : ""}" data-file="${esc(s.file)}">${isLoved ? "♥" : "♡"}</button></td>
+          </tr>
+        `;
+      }).join("");
+
+      contentArea.innerHTML = `
+        <div class="view-header"><h1>${esc(heading)}</h1><span>${list.length} songs</span></div>
+        <table class="song-table">
+          <thead>
+            <tr>
+              <th style="width:40px">#</th>
+              <th>TITLE</th>
+              <th>ARTIST</th>
+              <th>ALBUM</th>
+              <th style="width:70px">TIME</th>
+              <th style="width:40px"></th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+      `;
+
+      contentArea.querySelectorAll(".song-row").forEach(row => {
+        row.onclick = () => playSong(list[Number(row.dataset.idx)], list);
+      });
+      contentArea.querySelectorAll(".heart-btn").forEach(btn => {
+        btn.onclick = (e) => toggleLove(btn.dataset.file, e);
+      });
+    }
+
+    function render() {
+      const q = filterQuery.toLowerCase();
+      const filtered = allSongs.filter(s =>
+        (s.title || "").toLowerCase().includes(q) ||
+        (s.artist || "").toLowerCase().includes(q) ||
+        (s.album || "").toLowerCase().includes(q)
+      );
+
+      if (currentView === "songs") {
+        renderSongsTable(filtered, "Songs");
+      } else if (currentView === "loved") {
+        renderSongsTable(filtered.filter(s => loved.has(s.file)), "Loved Songs");
+      } else if (currentView === "albums") {
+        const map = {};
+        filtered.forEach(s => {
+          const key = s.album || "Unknown Album";
+          if (!map[key]) map[key] = { name: key, artist: s.artist, cover: s.cover, songs: [] };
+          map[key].songs.push(s);
+        });
+        const albums = Object.values(map);
+        contentArea.innerHTML = `
+          <div class="view-header"><h1>Albums</h1><span>${albums.length} albums</span></div>
+          <div class="grid">
+            ${albums.map((a, i) => `
+              <div class="card" data-album="${i}">
+                <img class="card-art" src="${a.cover ? encodeURI(a.cover) : fallbackArt}" alt="" loading="lazy" />
+                <div class="card-title">${esc(a.name)}</div>
+                <div class="card-sub">${esc(a.artist)} · ${a.songs.length} song${a.songs.length > 1 ? "s" : ""}</div>
+              </div>
+            `).join("")}
+          </div>
+        `;
+        contentArea.querySelectorAll(".card").forEach(c => {
+          const alb = albums[Number(c.dataset.album)];
+          c.onclick = () => renderSongsTable(alb.songs, alb.name);
+        });
+      } else if (currentView === "artists") {
+        const map = {};
+        filtered.forEach(s => {
+          const key = s.artist || "Unknown Artist";
+          if (!map[key]) map[key] = { name: key, cover: s.cover, albums: new Set(), songs: [] };
+          map[key].albums.add(s.album);
+          map[key].songs.push(s);
+        });
+        const artists = Object.values(map);
+        contentArea.innerHTML = `
+          <div class="view-header"><h1>Artists</h1><span>${artists.length} artists</span></div>
+          <div class="grid">
+            ${artists.map((ar, i) => `
+              <div class="card artist-card" data-artist="${i}">
+                <img class="card-art round" src="${ar.cover ? encodeURI(ar.cover) : fallbackArt}" alt="" loading="lazy" />
+                <div class="card-title">${esc(ar.name)}</div>
+                <div class="card-sub">${ar.albums.size} album${ar.albums.size > 1 ? "s" : ""} · ${ar.songs.length} song${ar.songs.length > 1 ? "s" : ""}</div>
+              </div>
+            `).join("")}
+          </div>
+        `;
+        contentArea.querySelectorAll(".card").forEach(c => {
+          const artObj = artists[Number(c.dataset.artist)];
+          c.onclick = () => renderSongsTable(artObj.songs, artObj.name);
+        });
+      } else if (currentView === "genres") {
+        const map = {};
+        filtered.forEach(s => {
+          const key = s.genre || "Unknown";
+          if (!map[key]) map[key] = [];
+          map[key].push(s);
+        });
+        const genres = Object.entries(map);
+        contentArea.innerHTML = `
+          <div class="view-header"><h1>Genres</h1><span>${genres.length} genres</span></div>
+          <div class="grid">
+            ${genres.map(([g, list], i) => `
+              <div class="card" data-genre="${i}">
+                <img class="card-art" src="${list[0]?.cover ? encodeURI(list[0].cover) : fallbackArt}" alt="" loading="lazy" />
+                <div class="card-title">${esc(g)}</div>
+                <div class="card-sub">${list.length} song${list.length > 1 ? "s" : ""}</div>
+              </div>
+            `).join("")}
+          </div>
+        `;
+        contentArea.querySelectorAll(".card").forEach(c => {
+          const [g, list] = genres[Number(c.dataset.genre)];
+          c.onclick = () => renderSongsTable(list, g);
+        });
+      }
+    }
+
+    document.querySelectorAll(".nav-item").forEach(el => {
+      el.onclick = () => {
+        document.querySelectorAll(".nav-item").forEach(n => n.classList.remove("active"));
+        el.classList.add("active");
+        currentView = el.dataset.view;
+        render();
+      };
+    });
+
+    document.getElementById("searchInput").oninput = (e) => {
+      filterQuery = e.target.value;
+      render();
+    };
+
+    document.getElementById("playBtn").onclick = () => {
+      if (!audio.src && queue.length) return playSong(queue[0], queue);
+      if (audio.paused) { audio.play(); document.getElementById("playBtn").textContent = "⏸"; }
+      else { audio.pause(); document.getElementById("playBtn").textContent = "▶"; }
+    };
+
+    function nextTrack() {
+      if (!queue.length) return;
+      const next = isShuffle ? Math.floor(Math.random() * queue.length) : (currentIndex + 1) % queue.length;
+      playSong(queue[next], queue);
+    }
+
+    document.getElementById("nextBtn").onclick = nextTrack;
+    document.getElementById("prevBtn").onclick = () => {
+      if (!queue.length) return;
+      const prev = (currentIndex - 1 + queue.length) % queue.length;
+      playSong(queue[prev], queue);
+    };
+    document.getElementById("shuffleBtn").onclick = (e) => { isShuffle = !isShuffle; e.target.classList.toggle("active", isShuffle); };
+    document.getElementById("repeatBtn").onclick = (e) => { isRepeat = !isRepeat; e.target.classList.toggle("active", isRepeat); };
+
+    audio.onended = () => isRepeat ? audio.play() : nextTrack();
+    audio.ontimeupdate = () => {
+      document.getElementById("curTime").textContent = fmt(audio.currentTime);
+      document.getElementById("remTime").textContent = "-" + fmt(audio.duration - audio.currentTime);
+      const pct = (audio.currentTime / audio.duration) || 0;
+      const bars = waveformEl.children;
+      const activeCount = Math.floor(pct * bars.length);
+      for (let i = 0; i < bars.length; i++) bars[i].classList.toggle("played", i <= activeCount);
+    };
+
+    waveformEl.onclick = (e) => {
+      if (!audio.duration) return;
+      const rect = waveformEl.getBoundingClientRect();
+      audio.currentTime = ((e.clientX - rect.left) / rect.width) * audio.duration;
+    };
+
+    document.getElementById("openModal").onclick = () => { if (audio.src) document.getElementById("nowModal").classList.add("open"); };
+    document.getElementById("closeModal").onclick = () => document.getElementById("nowModal").classList.remove("open");
+
+    init();
+  </script>
+</body>
+</html>

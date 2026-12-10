@@ -1,0 +1,1289 @@
+[
+  {
+    "title": "Lonely Day",
+    "artist": "System Of A Down",
+    "album": "Hypnotize",
+    "genre": "Unknown",
+    "duration": 167,
+    "file": "music/000 - System Of A Down - Lonely Day.mp3",
+    "cover": "covers/f07531f9b7fc.jpg"
+  },
+  {
+    "title": "Everybody's Fool",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "genre": "Unknown",
+    "duration": 195,
+    "file": "music/001 - Evanescence - Everybody's Fool.mp3",
+    "cover": "covers/68daedabf8a9.jpg"
+  },
+  {
+    "title": "I Want You Back",
+    "artist": "The Jackson 5",
+    "album": "Diana Ross Presents The Jackson 5",
+    "genre": "Unknown",
+    "duration": 176,
+    "file": "music/002 - The Jackson 5 - I Want You Back.mp3",
+    "cover": "covers/72968ca62301.jpg"
+  },
+  {
+    "title": "Young Girl A",
+    "artist": "siinamota",
+    "album": "Young Girl A - Single",
+    "genre": "Unknown",
+    "duration": 242,
+    "file": "music/003 - Siinamota - Young Girl A.mp3",
+    "cover": "covers/ee28a0f9469a.jpg"
+  },
+  {
+    "title": "Washing Machine Heart",
+    "artist": "Mitski",
+    "album": "Be the Cowboy",
+    "genre": "Unknown",
+    "duration": 128,
+    "file": "music/004 - Mitski - Washing Machine Heart.mp3",
+    "cover": "covers/77505111adbb.jpg"
+  },
+  {
+    "title": "Adam's Song",
+    "artist": "blink-182",
+    "album": "Enema Of The State",
+    "genre": "Unknown",
+    "duration": 249,
+    "file": "music/005 - blink-182 - Adam's Song.mp3",
+    "cover": "covers/0ef2ef7fa08a.jpg"
+  },
+  {
+    "title": "Jane!",
+    "artist": "The Long Faces",
+    "album": "Jane!",
+    "genre": "Unknown",
+    "duration": 187,
+    "file": "music/006 - The Long Faces - Jane!.mp3",
+    "cover": "covers/2dbd85ac215d.jpg"
+  },
+  {
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "album": "Meteora",
+    "genre": "Unknown",
+    "duration": 187,
+    "file": "music/007 - Linkin Park - Numb.mp3",
+    "cover": "covers/0a6321f455ed.jpg"
+  },
+  {
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "album": "Nevermind (Remastered)",
+    "genre": "Unknown",
+    "duration": 301,
+    "file": "music/008 - Nirvana - Smells Like Teen Spirit.mp3",
+    "cover": "covers/d48214a8fcc5.jpg"
+  },
+  {
+    "title": "Machine Love",
+    "artist": "Jamie Paige",
+    "album": "Constant Companions",
+    "genre": "Unknown",
+    "duration": 217,
+    "file": "music/009 - Jamie Paige - Machine Love.mp3",
+    "cover": "covers/d54e0e695a55.jpg"
+  },
+  {
+    "title": "A Little Piece of Heaven",
+    "artist": "Avenged Sevenfold",
+    "album": "Avenged Sevenfold",
+    "genre": "Unknown",
+    "duration": 480,
+    "file": "music/010 - Avenged Sevenfold - A Little Piece of Heaven.mp3",
+    "cover": "covers/32a13c2b9f44.jpg"
+  },
+  {
+    "title": "My Ordinary Life",
+    "artist": "The Living Tombstone",
+    "album": "My Ordinary Life",
+    "genre": "Unknown",
+    "duration": 230,
+    "file": "music/011 - The Living Tombstone - My Ordinary Life.mp3",
+    "cover": "covers/d8b48fbfafab.jpg"
+  },
+  {
+    "title": "Stressed Out",
+    "artist": "Twenty One Pilots",
+    "album": "Blurryface",
+    "genre": "Unknown",
+    "duration": 202,
+    "file": "music/012 - Twenty One Pilots - Stressed Out.mp3",
+    "cover": "covers/62e9e69f97d1.jpg"
+  },
+  {
+    "title": "You're Just Like Pop Music",
+    "artist": "YonKaGor",
+    "album": "You're Just Like Pop Music",
+    "genre": "Unknown",
+    "duration": 237,
+    "file": "music/013 - YonKaGor - You_re Just Like Pop Music.mp3",
+    "cover": "covers/5fe985195779.jpg"
+  },
+  {
+    "title": "Blue Bird",
+    "artist": "ivycomb/Moka/YonKaGor",
+    "album": "Blue Bird",
+    "genre": "Unknown",
+    "duration": 241,
+    "file": "music/014 - ivycomb, Moka, YonKaGor - Blue Bird.mp3",
+    "cover": "covers/7f9646a9b971.jpg"
+  },
+  {
+    "title": "PACEMAKER",
+    "artist": "The Quick Brown Fox",
+    "album": "GO LUCKY EP",
+    "genre": "Unknown",
+    "duration": 124,
+    "file": "music/015 - The Quick Brown Fox - PACEMAKER.mp3",
+    "cover": "covers/52709c6aa8b4.jpg"
+  },
+  {
+    "title": "Still Alive",
+    "artist": "Aperture Science Psychoacoustic Laboratories",
+    "album": "Portal 2: Songs to Test By (Original Game Soundtrack) [Collectors Edition]",
+    "genre": "Unknown",
+    "duration": 177,
+    "file": "music/016 - Aperture Science Psychoacoustic Laboratories - Still Alive.mp3",
+    "cover": "covers/d1a1353b7c49.jpg"
+  },
+  {
+    "title": "Nothing Special",
+    "artist": "STOMACH BOOK",
+    "album": "GOODNIGHT HYPNOPOMP",
+    "genre": "Unknown",
+    "duration": 248,
+    "file": "music/017 - STOMACH BOOK - Nothing Special.mp3",
+    "cover": "covers/0ac24900fdf9.jpg"
+  },
+  {
+    "title": "Welcome to The Internet",
+    "artist": "Bo Burnham",
+    "album": "INSIDE",
+    "genre": "Unknown",
+    "duration": 276,
+    "file": "music/018 - Bo Burnham - Welcome to The Internet.mp3",
+    "cover": "covers/3de68d762338.jpg"
+  },
+  {
+    "title": "I'm Not Okay (I Promise)",
+    "artist": "My Chemical Romance",
+    "album": "Three Cheers for Sweet Revenge",
+    "genre": "Unknown",
+    "duration": 186,
+    "file": "music/019 - My Chemical Romance - I'm Not Okay (I Promise).mp3",
+    "cover": "covers/859b8edfcefe.jpg"
+  },
+  {
+    "title": "My Ordinary Life - Sped Up",
+    "artist": "10X",
+    "album": "My Ordinary Life (Sped Up and Slowed)",
+    "genre": "Unknown",
+    "duration": 194,
+    "file": "music/020 - 10X - My Ordinary Life - Sped Up.mp3",
+    "cover": "covers/aca264c98976.jpg"
+  },
+  {
+    "title": "Haunted",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "genre": "Unknown",
+    "duration": 185,
+    "file": "music/021 - Evanescence - Haunted.mp3",
+    "cover": "covers/68daedabf8a9.jpg"
+  },
+  {
+    "title": "FUKOUNA GIRL",
+    "artist": "STOMACH BOOK",
+    "album": "GOODNIGHT HYPNOPOMP",
+    "genre": "Unknown",
+    "duration": 233,
+    "file": "music/022 - STOMACH BOOK - FUKOUNA GIRL.mp3",
+    "cover": "covers/0ac24900fdf9.jpg"
+  },
+  {
+    "title": "No Surprises",
+    "artist": "Radiohead",
+    "album": "OK Computer",
+    "genre": "Unknown",
+    "duration": 228,
+    "file": "music/023 - Radiohead - No Surprises.mp3",
+    "cover": "covers/302e3e176b93.jpg"
+  },
+  {
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "album": "Thriller",
+    "genre": "Unknown",
+    "duration": 294,
+    "file": "music/024 - Michael Jackson - Billie Jean.mp3",
+    "cover": "covers/9b3faef9b2e5.jpg"
+  },
+  {
+    "title": "Soulja Boy",
+    "artist": "The Quick Brown Fox",
+    "album": "SPEEDKORE 4 KIDZ!",
+    "genre": "Unknown",
+    "duration": 143,
+    "file": "music/025 - The Quick Brown Fox - Soulja Boy.mp3",
+    "cover": "covers/9630fbf291ef.jpg"
+  },
+  {
+    "title": "If I Were to Die",
+    "artist": "YonKaGor",
+    "album": "If I Were to Die",
+    "genre": "Unknown",
+    "duration": 225,
+    "file": "music/026 - YonKaGor - If I Were to Die.mp3",
+    "cover": "covers/7d673929b434.jpg"
+  },
+  {
+    "title": "Going Under",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "genre": "Unknown",
+    "duration": 214,
+    "file": "music/027 - Evanescence - Going Under.mp3",
+    "cover": "covers/68daedabf8a9.jpg"
+  },
+  {
+    "title": "My Last Breath",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "genre": "Unknown",
+    "duration": 247,
+    "file": "music/028 - Evanescence - My Last Breath.mp3",
+    "cover": "covers/68daedabf8a9.jpg"
+  },
+  {
+    "title": "Roll out the Fallout!",
+    "artist": "The Chalkeaters/Black Gryph0n/Benny Benack III",
+    "album": "Roll out the Fallout!",
+    "genre": "Unknown",
+    "duration": 178,
+    "file": "music/029 - The Chalkeaters, Black Gryph0n, Benny Benack III - Roll out the Fallout!.mp3",
+    "cover": "covers/d745b8cbb9d5.jpg"
+  },
+  {
+    "title": "Spoken For",
+    "artist": "FLAVOR FOLEY",
+    "album": "Spoken For",
+    "genre": "Unknown",
+    "duration": 244,
+    "file": "music/030 - FLAVOR FOLEY - Spoken For.mp3",
+    "cover": "covers/8ce2c63c5486.jpg"
+  },
+  {
+    "title": "Undone - The Sweater Song",
+    "artist": "Weezer",
+    "album": "Weezer",
+    "genre": "Unknown",
+    "duration": 305,
+    "file": "music/031 - Weezer - Undone - The Sweater Song.mp3",
+    "cover": "covers/6429ed44041e.jpg"
+  },
+  {
+    "title": "Toxicity",
+    "artist": "System Of A Down",
+    "album": "Toxicity",
+    "genre": "Unknown",
+    "duration": 218,
+    "file": "music/032 - System Of A Down - Toxicity.mp3",
+    "cover": "covers/36fdf9c1f75a.jpg"
+  },
+  {
+    "title": "stalk ur socials",
+    "artist": "s0rrow",
+    "album": "very sorrow days",
+    "genre": "Unknown",
+    "duration": 78,
+    "file": "music/033 - s0rrow - stalk ur socials.mp3",
+    "cover": "covers/0c967c76173f.jpg"
+  },
+  {
+    "title": "My Immortal",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "genre": "Unknown",
+    "duration": 262,
+    "file": "music/034 - Evanescence - My Immortal.mp3",
+    "cover": "covers/68daedabf8a9.jpg"
+  },
+  {
+    "title": "Notion",
+    "artist": "The Rare Occasions",
+    "album": "Notion",
+    "genre": "Unknown",
+    "duration": 195,
+    "file": "music/035 - The Rare Occasions - Notion.mp3",
+    "cover": "covers/bbe7c78780d0.jpg"
+  },
+  {
+    "title": "Melt ice cream",
+    "artist": "TRAP CHICK/Hatsune Miku/Kasane Teto",
+    "album": "Melt ice cream",
+    "genre": "Unknown",
+    "duration": 134,
+    "file": "music/036 - Melt ice cream - TRAP CHICK.mp3",
+    "cover": "covers/a6accc2cce07.jpg"
+  },
+  {
+    "title": "Vodka Cranberry",
+    "artist": "Conan Gray",
+    "album": "Wishbone",
+    "genre": "Unknown",
+    "duration": 245,
+    "file": "music/037 - Conan Gray - Vodka Cranberry.mp3",
+    "cover": "covers/11b5ffb9006b.jpg"
+  },
+  {
+    "title": "Tourniquet",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "genre": "Unknown",
+    "duration": 278,
+    "file": "music/038 - Evanescence - Tourniquet.mp3",
+    "cover": "covers/68daedabf8a9.jpg"
+  },
+  {
+    "title": "Top 10 Things to Do Before You Die",
+    "artist": "YonKaGor",
+    "album": "Top 10 Things to Do Before You Die",
+    "genre": "Unknown",
+    "duration": 160,
+    "file": "music/039 - YonKaGor - Top 10 Things to Do Before You Die.mp3",
+    "cover": "covers/0fda8057f8f1.jpg"
+  },
+  {
+    "title": "I Can't Handle Change",
+    "artist": "Roar",
+    "album": "I Can't Handle Change",
+    "genre": "Unknown",
+    "duration": 198,
+    "file": "music/040 - Roar - I Can_t Handle Change.mp3",
+    "cover": "covers/5f87c3ac0fe1.jpg"
+  },
+  {
+    "title": "All The Small Things",
+    "artist": "blink-182",
+    "album": "Enema Of The State",
+    "genre": "Unknown",
+    "duration": 167,
+    "file": "music/041 - blink-182 - All The Small Things.mp3",
+    "cover": "covers/0ef2ef7fa08a.jpg"
+  },
+  {
+    "title": "Ride",
+    "artist": "Twenty One Pilots",
+    "album": "Blurryface",
+    "genre": "Unknown",
+    "duration": 214,
+    "file": "music/042 - Twenty One Pilots - Ride.mp3",
+    "cover": "covers/62e9e69f97d1.jpg"
+  },
+  {
+    "title": "Looping The Rooms - English 60's Version",
+    "artist": "Matt Dusk",
+    "album": "Looping The Rooms (English 60's Version)",
+    "genre": "Unknown",
+    "duration": 132,
+    "file": "music/043 - Matt Dusk - Looping The Rooms - English 60_s Version.mp3",
+    "cover": "covers/f713811f6fd0.jpg"
+  },
+  {
+    "title": "SICK SICK SICK",
+    "artist": "STOMACH BOOK",
+    "album": "GOODNIGHT HYPNOPOMP",
+    "genre": "Unknown",
+    "duration": 189,
+    "file": "music/044 - STOMACH BOOK - SICK SICK SICK.mp3",
+    "cover": "covers/0ac24900fdf9.jpg"
+  },
+  {
+    "title": "BUTCHER VANITY",
+    "artist": "FLAVOR FOLEY",
+    "album": "CARDIAC CONTREPOINT",
+    "genre": "Unknown",
+    "duration": 187,
+    "file": "music/045 - FLAVOR FOLEY - BUTCHER VANITY.mp3",
+    "cover": "covers/e0d8d1e39390.jpg"
+  },
+  {
+    "title": "TERRIBLE THINGS",
+    "artist": "AXIE",
+    "album": "TERRIBLE THINGS",
+    "genre": "Unknown",
+    "duration": 276,
+    "file": "music/046 - AXIE - TERRIBLE THINGS.mp3",
+    "cover": "covers/dfcfdc1494f2.jpg"
+  },
+  {
+    "title": "PUNK TACTICS",
+    "artist": "Joey Valence & Brae",
+    "album": "PUNK TACTICS",
+    "genre": "Unknown",
+    "duration": 143,
+    "file": "music/047 - Joey Valence & Brae - PUNK TACTICS.mp3",
+    "cover": "covers/9cfe1710db1b.jpg"
+  },
+  {
+    "title": "Charlie's Inferno",
+    "artist": "That Handsome Devil",
+    "album": "The Heart Goes to Heaven, The Head Goes to Hell",
+    "genre": "Unknown",
+    "duration": 224,
+    "file": "music/048 - That Handsome Devil - Charlie_s Inferno.mp3",
+    "cover": "covers/8381040a07c1.jpg"
+  },
+  {
+    "title": "I'm Still Standing",
+    "artist": "Elton John",
+    "album": "Too Low For Zero",
+    "genre": "Unknown",
+    "duration": 183,
+    "file": "music/049 - Elton John - I_m Still Standing.mp3",
+    "cover": "covers/c741afcf8b4c.jpg"
+  },
+  {
+    "title": "Change - Instrumental Version",
+    "artist": "Wain St.",
+    "album": "CHANGE",
+    "genre": "Unknown",
+    "duration": 133,
+    "file": "music/050 - Wain St. - Change - Instrumental Version.mp3",
+    "cover": "covers/9b465c73092e.jpg"
+  },
+  {
+    "title": "Bang Bang - New Version",
+    "artist": "K'NAAN/Adam Levine",
+    "album": "Troubadour",
+    "genre": "Unknown",
+    "duration": 183,
+    "file": "music/051 - K_NAAN, Adam Levine - Bang Bang - New Version.mp3",
+    "cover": "covers/52fe8a0180f9.jpg"
+  },
+  {
+    "title": "Can't Stop",
+    "artist": "Red Hot Chili Peppers",
+    "album": "By the Way (Deluxe Edition)",
+    "genre": "Unknown",
+    "duration": 269,
+    "file": "music/052 - Red Hot Chili Peppers - Can_t Stop.mp3",
+    "cover": "covers/80ca490c5999.jpg"
+  },
+  {
+    "title": "Polkamania!",
+    "artist": "\"Weird Al\" Yankovic",
+    "album": "Polkamania!",
+    "genre": "Unknown",
+    "duration": 246,
+    "file": "music/053 - _Weird Al_ Yankovic - Polkamania!.mp3",
+    "cover": "covers/049231e05767.jpg"
+  },
+  {
+    "title": "Bottle Rocket Astronaut",
+    "artist": "Bug Hunter",
+    "album": "Bottle Rocket Astronaut",
+    "genre": "Unknown",
+    "duration": 162,
+    "file": "music/054 - Bug Hunter - Bottle Rocket Astronaut.mp3",
+    "cover": "covers/790caeea2790.jpg"
+  },
+  {
+    "title": "Man in the Mirror",
+    "artist": "Michael Jackson",
+    "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+    "genre": "Unknown",
+    "duration": 319,
+    "file": "music/055 - Michael Jackson - Man in the Mirror.mp3",
+    "cover": "covers/dd54cbe3e395.jpg"
+  },
+  {
+    "title": "Hatsune Hospitality",
+    "artist": "Polybrow",
+    "album": "Hatsune Hospitality",
+    "genre": "Unknown",
+    "duration": 191,
+    "file": "music/056 - Polybrow - Hatsune Hospitality.mp3",
+    "cover": "covers/cd95f586bf51.jpg"
+  },
+  {
+    "title": "Down Down Down",
+    "artist": "ivycomb/OodleZz",
+    "album": "Down Down Down",
+    "genre": "Unknown",
+    "duration": 217,
+    "file": "music/057 - ivycomb, OodleZz - Down Down Down.mp3",
+    "cover": "covers/6d015e567499.jpg"
+  },
+  {
+    "title": "The Wallflower Equation",
+    "artist": "Vylet Pony",
+    "album": "Monarch of Monsters",
+    "genre": "Unknown",
+    "duration": 725,
+    "file": "music/058 - Vylet Pony - The Wallflower Equation.mp3",
+    "cover": "covers/750dd964714c.jpg"
+  },
+  {
+    "title": "Rock with You - Single Version",
+    "artist": "Michael Jackson",
+    "album": "Off the Wall",
+    "genre": "Unknown",
+    "duration": 220,
+    "file": "music/059 - Michael Jackson - Rock with You - Single Version.mp3",
+    "cover": "covers/7de81c43cee5.jpg"
+  },
+  {
+    "title": "INVISIBLE",
+    "artist": "Duran Duran",
+    "album": "FUTURE PAST",
+    "genre": "Unknown",
+    "duration": 191,
+    "file": "music/060 - Duran Duran - INVISIBLE.mp3",
+    "cover": "covers/1efad7fe04d2.jpg"
+  },
+  {
+    "title": "I Wish",
+    "artist": "Skee-Lo",
+    "album": "I Wish",
+    "genre": "Unknown",
+    "duration": 249,
+    "file": "music/061 - Skee-Lo - I Wish.mp3",
+    "cover": "covers/64a1b93208c5.jpg"
+  },
+  {
+    "title": "Bohemian Rhapsody - Remastered 2011",
+    "artist": "Queen",
+    "album": "A Night At The Opera (Deluxe Remastered Version)",
+    "genre": "Unknown",
+    "duration": 354,
+    "file": "music/062 - Queen - Bohemian Rhapsody - Remastered 2011.mp3",
+    "cover": "covers/f3f20f769101.jpg"
+  },
+  {
+    "title": "Bad - 2012 Remaster",
+    "artist": "Michael Jackson",
+    "album": "Bad (Remastered)",
+    "genre": "Unknown",
+    "duration": 247,
+    "file": "music/063 - Michael Jackson - Bad - 2012 Remaster.mp3",
+    "cover": "covers/9bac52d74972.jpg"
+  },
+  {
+    "title": "In the End",
+    "artist": "Linkin Park",
+    "album": "Hybrid Theory (Bonus Edition)",
+    "genre": "Unknown",
+    "duration": 216,
+    "file": "music/064 - Linkin Park - In the End.mp3",
+    "cover": "covers/9f0def459900.jpg"
+  },
+  {
+    "title": "Teto the 31st (feat. KASANE TETO & Ui)",
+    "artist": "はろける/Kasane Teto/Ui",
+    "album": "Teto the 31st (feat. KASANE TETO & Ui)",
+    "genre": "Unknown",
+    "duration": 138,
+    "file": "music/065 - Teto the 31st (feat. KASANE TETO & Ui) - はろける.mp3",
+    "cover": "covers/85f0bb82db86.jpg"
+  },
+  {
+    "title": "Mr. Blue Sky",
+    "artist": "Electric Light Orchestra",
+    "album": "Out of the Blue",
+    "genre": "Unknown",
+    "duration": 302,
+    "file": "music/066 - Electric Light Orchestra - Mr. Blue Sky.mp3",
+    "cover": "covers/39d87fd5e345.jpg"
+  },
+  {
+    "title": "Nope your too late i already died",
+    "artist": "wifiskeleton/i wanna be a jack-o-lantern",
+    "album": "suburban daredevil",
+    "genre": "Unknown",
+    "duration": 90,
+    "file": "music/067 - wifiskeleton, i wanna be a jack-o-lantern - Nope your too late i already died.mp3",
+    "cover": "covers/0ec01dc3aba0.jpg"
+  },
+  {
+    "title": "The Emptiness Machine",
+    "artist": "Linkin Park",
+    "album": "The Emptiness Machine",
+    "genre": "Unknown",
+    "duration": 200,
+    "file": "music/068 - Linkin Park - The Emptiness Machine.mp3",
+    "cover": "covers/beab24a66fb4.jpg"
+  },
+  {
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "album": "Thriller",
+    "genre": "Unknown",
+    "duration": 357,
+    "file": "music/069 - Michael Jackson - Thriller.mp3",
+    "cover": "covers/9b3faef9b2e5.jpg"
+  },
+  {
+    "title": "Oh Klahoma",
+    "artist": "Jack Stauber",
+    "album": "Pop Food",
+    "genre": "Unknown",
+    "duration": 185,
+    "file": "music/070 - Jack Stauber - Oh Klahoma.mp3",
+    "cover": "covers/efff5f291061.jpg"
+  },
+  {
+    "title": "Discord",
+    "artist": "The Living Tombstone/Eurobeat Brony",
+    "album": "Discord",
+    "genre": "Unknown",
+    "duration": 193,
+    "file": "music/071 - The Living Tombstone, Eurobeat Brony - Discord.mp3",
+    "cover": "covers/27f3f7df74d4.jpg"
+  },
+  {
+    "title": "Break Stuff",
+    "artist": "Limp Bizkit",
+    "album": "Significant Other",
+    "genre": "Unknown",
+    "duration": 166,
+    "file": "music/072 - Limp Bizkit - Break Stuff.mp3",
+    "cover": "covers/d1e1422b4193.jpg"
+  },
+  {
+    "title": "Absolute Territory",
+    "artist": "Ken Ashcorp",
+    "album": "Absolute Territory",
+    "genre": "Unknown",
+    "duration": 268,
+    "file": "music/073 - Ken Ashcorp - Absolute Territory.mp3",
+    "cover": "covers/7874306dd9bc.jpg"
+  },
+  {
+    "title": "triplets",
+    "artist": "Synthet",
+    "album": "duo queue",
+    "genre": "Unknown",
+    "duration": 115,
+    "file": "music/074 - Synthet - triplets.mp3",
+    "cover": "covers/2b92b0f802ed.jpg"
+  },
+  {
+    "title": "Bring Me To Life",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "genre": "Unknown",
+    "duration": 235,
+    "file": "music/075 - Evanescence - Bring Me To Life.mp3",
+    "cover": "covers/68daedabf8a9.jpg"
+  },
+  {
+    "title": "Impostor Syndrome",
+    "artist": "Sidney Gish",
+    "album": "No Dogs Allowed",
+    "genre": "Unknown",
+    "duration": 294,
+    "file": "music/076 - Sidney Gish - Impostor Syndrome.mp3",
+    "cover": "covers/b71e344bb556.jpg"
+  },
+  {
+    "title": "Medicine",
+    "artist": "Sasuke Haraguchi",
+    "album": "Medicine",
+    "genre": "Unknown",
+    "duration": 124,
+    "file": "music/077 - Sasuke Haraguchi - Medicine.mp3",
+    "cover": "covers/1c99a831b11c.jpg"
+  },
+  {
+    "title": "505",
+    "artist": "Arctic Monkeys",
+    "album": "Favourite Worst Nightmare (Standard Version)",
+    "genre": "Unknown",
+    "duration": 253,
+    "file": "music/078 - Arctic Monkeys - 505.mp3",
+    "cover": "covers/ee0007de9c54.jpg"
+  },
+  {
+    "title": "unhappy",
+    "artist": "s0rrow",
+    "album": "unhappy",
+    "genre": "Unknown",
+    "duration": 98,
+    "file": "music/079 - s0rrow - unhappy.mp3",
+    "cover": "covers/b127b6ea4a00.jpg"
+  },
+  {
+    "title": "What I've Done",
+    "artist": "Linkin Park",
+    "album": "Minutes to Midnight",
+    "genre": "Unknown",
+    "duration": 205,
+    "file": "music/080 - Linkin Park - What I_ve Done.mp3",
+    "cover": "covers/9162b162f7d2.jpg"
+  },
+  {
+    "title": "Teenage Dirtbag",
+    "artist": "Wheatus",
+    "album": "Wheatus",
+    "genre": "Unknown",
+    "duration": 241,
+    "file": "music/081 - Wheatus - Teenage Dirtbag.mp3",
+    "cover": "covers/5f8609c35c96.jpg"
+  },
+  {
+    "title": "It's Going Down Now",
+    "artist": "Azumi Takahashi/Lotus Juice/ATLUS Sound Team/ATLUS GAME MUSIC",
+    "album": "Persona 3 Reload Original Soundtrack",
+    "genre": "Unknown",
+    "duration": 186,
+    "file": "music/082 - Azumi Takahashi, Lotus Juice, ATLUS Sound Team, ATLUS GAME MUSIC - It_s Going Down Now.mp3",
+    "cover": "covers/89164b11a53a.jpg"
+  },
+  {
+    "title": "Basics in Behavior (feat. Or3o) - Blue Version",
+    "artist": "The Living Tombstone/OR3O",
+    "album": "Basics in Behavior (Blue Version)",
+    "genre": "Unknown",
+    "duration": 237,
+    "file": "music/083 - The Living Tombstone, OR3O - Basics in Behavior (feat. Or3o) - Blue Version.mp3",
+    "cover": "covers/70b974be5017.jpg"
+  },
+  {
+    "title": "Whisper",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "genre": "Unknown",
+    "duration": 327,
+    "file": "music/084 - Evanescence - Whisper.mp3",
+    "cover": "covers/68daedabf8a9.jpg"
+  },
+  {
+    "title": "Should I Stay or Should I Go - Remastered",
+    "artist": "The Clash",
+    "album": "Combat Rock (Remastered)",
+    "genre": "Unknown",
+    "duration": 189,
+    "file": "music/085 - The Clash - Should I Stay or Should I Go - Remastered.mp3",
+    "cover": "covers/e423f79855e6.jpg"
+  },
+  {
+    "title": "Trash Talkin'",
+    "artist": "YonKaGor/Kennyoung",
+    "album": "Trash Talkin'",
+    "genre": "Unknown",
+    "duration": 223,
+    "file": "music/086 - YonKaGor, Kennyoung - Trash Talkin_.mp3",
+    "cover": "covers/9c682892894b.jpg"
+  },
+  {
+    "title": "Fluorescent Adolescent",
+    "artist": "Arctic Monkeys",
+    "album": "Favourite Worst Nightmare (Standard Version)",
+    "genre": "Unknown",
+    "duration": 173,
+    "file": "music/087 - Arctic Monkeys - Fluorescent Adolescent.mp3",
+    "cover": "covers/ee0007de9c54.jpg"
+  },
+  {
+    "title": "NOW That's What I Call Polka!",
+    "artist": "\"Weird Al\" Yankovic",
+    "album": "Mandatory Fun",
+    "genre": "Unknown",
+    "duration": 246,
+    "file": "music/088 - _Weird Al_ Yankovic - NOW That_s What I Call Polka!.mp3",
+    "cover": "covers/60890ba5fd72.jpg"
+  },
+  {
+    "title": "Chop Suey!",
+    "artist": "System Of A Down",
+    "album": "Toxicity",
+    "genre": "Unknown",
+    "duration": 210,
+    "file": "music/089 - System Of A Down - Chop Suey!.mp3",
+    "cover": "covers/36fdf9c1f75a.jpg"
+  },
+  {
+    "title": "Everybody Wants To Rule The World",
+    "artist": "Tears For Fears",
+    "album": "Songs From The Big Chair",
+    "genre": "Unknown",
+    "duration": 251,
+    "file": "music/090 - Tears For Fears - Everybody Wants To Rule The World.mp3",
+    "cover": "covers/a5f4a826db25.jpg"
+  },
+  {
+    "title": "Perfect System",
+    "artist": "Oingo Boingo",
+    "album": "Only A Lad",
+    "genre": "Unknown",
+    "duration": 226,
+    "file": "music/091 - Oingo Boingo - Perfect System.mp3",
+    "cover": "covers/758ab3cff36f.jpg"
+  },
+  {
+    "title": "Want You Gone",
+    "artist": "Aperture Science Psychoacoustic Laboratories",
+    "album": "Portal 2: Songs to Test By (Original Game Soundtrack) [Collectors Edition]",
+    "genre": "Unknown",
+    "duration": 143,
+    "file": "music/092 - Aperture Science Psychoacoustic Laboratories - Want You Gone.mp3",
+    "cover": "covers/d1a1353b7c49.jpg"
+  },
+  {
+    "title": "KATAMARI",
+    "artist": "femtanyl",
+    "album": "KATAMARI",
+    "genre": "Unknown",
+    "duration": 158,
+    "file": "music/093 - femtanyl - KATAMARI.mp3",
+    "cover": "covers/4d5e34b07ec8.jpg"
+  },
+  {
+    "title": "Taking Over Me",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "genre": "Unknown",
+    "duration": 228,
+    "file": "music/094 - Evanescence - Taking Over Me.mp3",
+    "cover": "covers/68daedabf8a9.jpg"
+  },
+  {
+    "title": "The Big Black",
+    "artist": "The Quick Brown Fox",
+    "album": "SPEEDKORE 4 KIDZ!",
+    "genre": "Unknown",
+    "duration": 144,
+    "file": "music/095 - The Quick Brown Fox - The Big Black.mp3",
+    "cover": "covers/9630fbf291ef.jpg"
+  },
+  {
+    "title": "How the World Works",
+    "artist": "Bo Burnham",
+    "album": "INSIDE",
+    "genre": "Unknown",
+    "duration": 255,
+    "file": "music/096 - Bo Burnham - How the World Works.mp3",
+    "cover": "covers/3de68d762338.jpg"
+  },
+  {
+    "title": "The One Who's Running The Show - 60's Version",
+    "artist": "Matt Dusk",
+    "album": "The One Who's Running The Show (60's Version)",
+    "genre": "Unknown",
+    "duration": 134,
+    "file": "music/097 - Matt Dusk - The One Who_s Running The Show - 60_s Version.mp3",
+    "cover": "covers/298e7f1c4974.jpg"
+  },
+  {
+    "title": "Rip Roar Power",
+    "artist": "The Quick Brown Fox",
+    "album": "SPEEDKORE 4 KIDZ!",
+    "genre": "Unknown",
+    "duration": 109,
+    "file": "music/098 - The Quick Brown Fox - Rip Roar Power.mp3",
+    "cover": "covers/9630fbf291ef.jpg"
+  },
+  {
+    "title": "Retry Now",
+    "artist": "NAKISO",
+    "album": "Retry Now",
+    "genre": "Unknown",
+    "duration": 109,
+    "file": "music/099 - NAKISO - Retry Now.mp3",
+    "cover": "covers/a580afb6406c.jpg"
+  },
+  {
+    "title": "this thought",
+    "artist": "snuffles/Frizk",
+    "album": "this thought",
+    "genre": "Unknown",
+    "duration": 198,
+    "file": "music/100 - snuffles, Frizk - this thought.mp3",
+    "cover": "covers/70e8e635a3f5.jpg"
+  },
+  {
+    "title": "ALL MY FELLAS (FRIZKY)",
+    "artist": "Frizk",
+    "album": "ALL MY FELLAS (FRIZKY)",
+    "genre": "Unknown",
+    "duration": 108,
+    "file": "music/101 - Frizk - ALL MY FELLAS (FRIZKY).mp3",
+    "cover": "covers/d2ba6ce18855.jpg"
+  },
+  {
+    "title": "Count to Three",
+    "artist": "The Chalkeaters/The Stupendium/Ellen McLain",
+    "album": "Count to Three",
+    "genre": "Unknown",
+    "duration": 179,
+    "file": "music/102 - The Chalkeaters, The Stupendium, Ellen McLain - Count to Three.mp3",
+    "cover": "covers/727ce92342c5.jpg"
+  },
+  {
+    "title": "Don't Stop 'Til You Get Enough",
+    "artist": "Michael Jackson",
+    "album": "Off the Wall",
+    "genre": "Unknown",
+    "duration": 365,
+    "file": "music/103 - Michael Jackson - Don_t Stop _Til You Get Enough.mp3",
+    "cover": "covers/7de81c43cee5.jpg"
+  },
+  {
+    "title": "Albuquerque",
+    "artist": "\"Weird Al\" Yankovic",
+    "album": "Running With Scissors",
+    "genre": "Unknown",
+    "duration": 683,
+    "file": "music/104 - _Weird Al_ Yankovic - Albuquerque.mp3",
+    "cover": "covers/ddfa73cce524.jpg"
+  },
+  {
+    "title": "American Idiot",
+    "artist": "Green Day",
+    "album": "American Idiot",
+    "genre": "Unknown",
+    "duration": 174,
+    "file": "music/105 - Green Day - American Idiot.mp3",
+    "cover": "covers/69eb0435ce0c.jpg"
+  },
+  {
+    "title": "Beat It",
+    "artist": "Michael Jackson",
+    "album": "Thriller",
+    "genre": "Unknown",
+    "duration": 258,
+    "file": "music/106 - Michael Jackson - Beat It.mp3",
+    "cover": "covers/9b3faef9b2e5.jpg"
+  },
+  {
+    "title": "Everything You Know Is Wrong",
+    "artist": "\"Weird Al\" Yankovic",
+    "album": "Bad Hair Day",
+    "genre": "Unknown",
+    "duration": 227,
+    "file": "music/107 - _Weird Al_ Yankovic - Everything You Know Is Wrong.mp3",
+    "cover": "covers/6c5037177241.jpg"
+  },
+  {
+    "title": "Lilly's Theme",
+    "artist": "L0V3M1ST",
+    "album": "Lilly's Theme",
+    "genre": "Unknown",
+    "duration": 208,
+    "file": "music/108 - L0V3M1ST - Lilly_s Theme.mp3",
+    "cover": "covers/75a3f56e83ab.jpg"
+  },
+  {
+    "title": "Never Ever Getting Rid of Me",
+    "artist": "Christopher Fitzgerald/Kimiko Glenn/Waitress Original Broadway Cast Ensemble",
+    "album": "Waitress (Original Broadway Cast Recording)",
+    "genre": "Unknown",
+    "duration": 136,
+    "file": "music/109 - Christopher Fitzgerald, Kimiko Glenn, Waitress Original Broadway Cast Ensemble - Never Ever Getting Rid of Me.mp3",
+    "cover": "covers/70c9154555b9.jpg"
+  },
+  {
+    "title": "what the",
+    "artist": "snuffles",
+    "album": "what the",
+    "genre": "Unknown",
+    "duration": 113,
+    "file": "music/110 - snuffles - what the.mp3",
+    "cover": "covers/706b7eb5993a.jpg"
+  },
+  {
+    "title": "Smooth Criminal - 2012 Remaster",
+    "artist": "Michael Jackson",
+    "album": "Bad 25th Anniversary",
+    "genre": "Unknown",
+    "duration": 257,
+    "file": "music/111 - Michael Jackson - Smooth Criminal - 2012 Remaster.mp3",
+    "cover": "covers/42c55a9aa831.jpg"
+  },
+  {
+    "title": "Teenagers",
+    "artist": "My Chemical Romance",
+    "album": "The Black Parade",
+    "genre": "Unknown",
+    "duration": 161,
+    "file": "music/112 - My Chemical Romance - Teenagers.mp3",
+    "cover": "covers/66e38190c4bd.jpg"
+  },
+  {
+    "title": "BIRDBRAIN",
+    "artist": "Jamie Paige/OK Glass",
+    "album": "Constant Companions (Deluxe Edition)",
+    "genre": "Unknown",
+    "duration": 255,
+    "file": "music/113 - Jamie Paige, OK Glass - BIRDBRAIN.mp3",
+    "cover": "covers/19c04ff842ed.jpg"
+  },
+  {
+    "title": "bee.",
+    "artist": "GroovyDominoes52",
+    "album": "bee.",
+    "genre": "Unknown",
+    "duration": 66,
+    "file": "music/114 - GroovyDominoes52 - bee..mp3",
+    "cover": "covers/7b308e2b9cf6.jpg"
+  },
+  {
+    "title": "GIRL HELL 1999",
+    "artist": "femtanyl",
+    "album": "GIRL HELL 1999",
+    "genre": "Unknown",
+    "duration": 145,
+    "file": "music/115 - femtanyl - GIRL HELL 1999.mp3",
+    "cover": "covers/4a1fb687c2d8.jpg"
+  },
+  {
+    "title": "Execution Clap",
+    "artist": "TRAP CHICK/重音テト",
+    "album": "Execution Clap",
+    "genre": "Unknown",
+    "duration": 194,
+    "file": "music/116 - TRAP CHICK, 重音テト - Execution Clap.mp3",
+    "cover": "covers/982a8641c8cc.jpg"
+  },
+  {
+    "title": "From the Start",
+    "artist": "Good Kid",
+    "album": "From the Start",
+    "genre": "Unknown",
+    "duration": 150,
+    "file": "music/117 - Good Kid - From the Start.mp3",
+    "cover": "covers/d3fbcb4f8a83.jpg"
+  },
+  {
+    "title": "Imaginary",
+    "artist": "Evanescence",
+    "album": "Fallen",
+    "genre": "Unknown",
+    "duration": 256,
+    "file": "music/118 - Evanescence - Imaginary.mp3",
+    "cover": "covers/68daedabf8a9.jpg"
+  },
+  {
+    "title": "Frizk Fundamentals!",
+    "artist": "Frizk",
+    "album": "Frizk Fundamentals!",
+    "genre": "Unknown",
+    "duration": 120,
+    "file": "music/119 - Frizk - Frizk Fundamentals!.mp3",
+    "cover": "covers/9714d2181c8b.jpg"
+  },
+  {
+    "title": "Virtual Insanity",
+    "artist": "Jamiroquai",
+    "album": "Pop Music: The Modern Era 1976-1999",
+    "genre": "Unknown",
+    "duration": 227,
+    "file": "music/120 - Jamiroquai - Virtual Insanity.mp3",
+    "cover": "covers/999c4fdf1ad6.jpg"
+  },
+  {
+    "title": "Death By Glamour",
+    "artist": "Toby Fox",
+    "album": "UNDERTALE Soundtrack",
+    "genre": "Unknown",
+    "duration": 134,
+    "file": "music/121 - Toby Fox - Death By Glamour.mp3",
+    "cover": "covers/55d28fc766d2.jpg"
+  },
+  {
+    "title": "All The Things She Said",
+    "artist": "t.A.T.u.",
+    "album": "200 KM/H In The Wrong Lane (10th Anniversary Edition)",
+    "genre": "Unknown",
+    "duration": 214,
+    "file": "music/122 - t.A.T.u. - All The Things She Said.mp3",
+    "cover": "covers/319e8ce1bf8a.jpg"
+  },
+  {
+    "title": "Modify",
+    "artist": "Lemon Demon",
+    "album": "View-Monster",
+    "genre": "Unknown",
+    "duration": 177,
+    "file": "music/123 - Lemon Demon - Modify.mp3",
+    "cover": "covers/29f15343a9c1.jpg"
+  },
+  {
+    "title": "Freaks",
+    "artist": "Surf Curse",
+    "album": "Freaks",
+    "genre": "Unknown",
+    "duration": 147,
+    "file": "music/124 - Surf Curse - Freaks.mp3",
+    "cover": "covers/fa4a60a8cf7c.jpg"
+  },
+  {
+    "title": "Local Forecast - Elevator",
+    "artist": "Kevin MacLeod",
+    "album": "Disco Ultralounge",
+    "genre": "Unknown",
+    "duration": 189,
+    "file": "music/125 - Kevin MacLeod - Local Forecast - Elevator.mp3",
+    "cover": "covers/7683862e9000.jpg"
+  },
+  {
+    "title": "It’s Not Like I Like You!!",
+    "artist": "Static-P",
+    "album": "It’s Not Like I Like You!!",
+    "genre": "Unknown",
+    "duration": 280,
+    "file": "music/126 - Static-P - It’s Not Like I Like You!!.mp3",
+    "cover": "covers/5046155cfa15.jpg"
+  },
+  {
+    "title": "Meow",
+    "artist": "lvusm",
+    "album": "Meow",
+    "genre": "Unknown",
+    "duration": 143,
+    "file": "music/127 - lvusm - Meow.mp3",
+    "cover": "covers/0f6bfe4bd5ea.jpg"
+  },
+  {
+    "title": "McDonald's in the Pentagon",
+    "artist": "Silly Stu",
+    "album": "McDonald's in the Pentagon",
+    "genre": "Unknown",
+    "duration": 65,
+    "file": "music/128 - Silly Stu - McDonald_s in the Pentagon.mp3",
+    "cover": "covers/66729eb4acf8.jpg"
+  },
+  {
+    "title": "Animal I Have Become",
+    "artist": "Three Days Grace",
+    "album": "One-X",
+    "genre": "Unknown",
+    "duration": 230,
+    "file": "music/129 - Three Days Grace - Animal I Have Become.mp3",
+    "cover": "covers/5e580998dbb6.jpg"
+  },
+  {
+    "title": "Creep",
+    "artist": "Radiohead",
+    "album": "Pablo Honey",
+    "genre": "Unknown",
+    "duration": 236,
+    "file": "music/130 - Radiohead - Creep.mp3",
+    "cover": "covers/f2643f1230f0.jpg"
+  },
+  {
+    "title": "Loonboon (In-Game)",
+    "artist": "Laura Shigihara",
+    "album": "Plants Vs. Zombies (Original Video Game Soundtrack)",
+    "genre": "Unknown",
+    "duration": 124,
+    "file": "music/131 - Laura Shigihara - Loonboon (In-Game).mp3",
+    "cover": "covers/f8b515b892a8.jpg"
+  },
+  {
+    "title": "Dream Sweet in Sea Major",
+    "artist": "Miracle Musical",
+    "album": "Hawaii: Part II",
+    "genre": "Unknown",
+    "duration": 420,
+    "file": "music/132 - Miracle Musical - Dream Sweet in Sea Major.mp3",
+    "cover": "covers/bf877c9e05a3.jpg"
+  },
+  {
+    "title": "9 to 5",
+    "artist": "Dolly Parton",
+    "album": "9 To 5 And Odd Jobs",
+    "genre": "Unknown",
+    "duration": 162,
+    "file": "music/133 - Dolly Parton - 9 to 5.mp3",
+    "cover": "covers/cc9e27d91d7b.jpg"
+  },
+  {
+    "title": "Harder, Better, Faster, Stronger",
+    "artist": "Daft Punk",
+    "album": "Discovery",
+    "genre": "Unknown",
+    "duration": 226,
+    "file": "music/134 - Daft Punk - Harder, Better, Faster, Stronger.mp3",
+    "cover": "covers/df7b586b8f2f.jpg"
+  },
+  {
+    "title": "Monster",
+    "artist": "Skillet",
+    "album": "Awake",
+    "genre": "Unknown",
+    "duration": 178,
+    "file": "music/135 - Skillet - Monster.mp3",
+    "cover": "covers/f16182c28f7b.jpg"
+  },
+  {
+    "title": "Tetoris",
+    "artist": "柊マグネタイト",
+    "album": "Tetoris",
+    "genre": "Unknown",
+    "duration": 142,
+    "file": "music/136 - 柊マグネタイト - Tetoris.mp3",
+    "cover": "covers/65ae6f90c951.jpg"
+  },
+  {
+    "title": "Cutie Mew Mew Magic",
+    "artist": "Toby Fox/Camellia",
+    "album": "DELTARUNE Chapter 5 (Original Game Soundtrack)",
+    "genre": "Unknown",
+    "duration": 184,
+    "file": "music/137 - Toby Fox, Camellia - Cutie Mew Mew Magic.mp3",
+    "cover": "covers/a2f24f580224.jpg"
+  },
+  {
+    "title": "Static",
+    "artist": "FLAVOR FOLEY",
+    "album": "Static",
+    "genre": "Unknown",
+    "duration": 244,
+    "file": "music/138 - FLAVOR FOLEY - Static.mp3",
+    "cover": "covers/2bc28f75d2bb.jpg"
+  },
+  {
+    "title": "Canzoni preferite",
+    "artist": "Yugo Kanno",
+    "album": "JOJO'S BIZARRE ADVENTURE -Golden Wind O.S.T vol.1 Overture",
+    "genre": "Unknown",
+    "duration": 144,
+    "file": "music/139 - Yugo Kanno - Canzoni preferite.mp3",
+    "cover": "covers/a15b727062bc.jpg"
+  },
+  {
+    "title": "Doki Doki Literature Club!",
+    "artist": "Dan Salvato",
+    "album": "Doki Doki Literature Club! (Original Soundtrack)",
+    "genre": "Unknown",
+    "duration": 127,
+    "file": "music/140 - Dan Salvato - Doki Doki Literature Club!.mp3",
+    "cover": "covers/16066c2317bd.jpg"
+  },
+  {
+    "title": "Your Reality",
+    "artist": "Dan Salvato",
+    "album": "Doki Doki Literature Club! (Original Soundtrack)",
+    "genre": "Unknown",
+    "duration": 181,
+    "file": "music/141 - Dan Salvato - Your Reality.mp3",
+    "cover": "covers/16066c2317bd.jpg"
+  },
+  {
+    "title": "Sayo-Nara",
+    "artist": "Dan Salvato",
+    "album": "Doki Doki Literature Club! (Original Soundtrack)",
+    "genre": "Unknown",
+    "duration": 157,
+    "file": "music/142 - Dan Salvato - Sayo-Nara.mp3",
+    "cover": "covers/16066c2317bd.jpg"
+  }
+]
